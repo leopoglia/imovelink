@@ -39,7 +39,7 @@ Para definir a senha de uma conta existente, execute `npm run auth:set-password`
 
 ## Monitoramento
 
-`npm run dev` sobe a aplicação e o Prometheus juntos; `Ctrl+C` encerra os dois. Para rodar só um deles, use `npm run dev:app` ou `npm run monitor`.
+`npm run dev` sobe a aplicação e o Prometheus juntos; `Ctrl+C` encerra os dois. Para rodar só um deles, use `npm run dev:app` ou `npm run monitor`. Com a build de produção, `npm run start:all` faz o mesmo: sobe `npm run start` e o Prometheus juntos (rode `npm run build` antes). `npm run start` sozinho não inicia o Prometheus.
 
 O executável do Prometheus não faz parte do repositório: baixe em [prometheus.io/download](https://prometheus.io/download) (windows-amd64) e descompacte. O script procura nos locais comuns; se estiver em outro, informe o caminho em `PROMETHEUS_BIN`.
 

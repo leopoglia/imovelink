@@ -10,6 +10,7 @@
     "monitor": "powershell -NoProfile -ExecutionPolicy Bypass -File monitoring/iniciar.ps1",
     "build": "next build",
     "start": "next start",
+    "start:all": "concurrently -n app,prom -c cyan,magenta --kill-others-on-fail=false \"npm:start\" \"npm:monitor\"",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
