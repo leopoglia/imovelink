@@ -59,7 +59,7 @@ const schema = z.discriminatedUnion("action", [
 /** Códigos técnicos viram explicações acionáveis para quem está na tela. */
 const EXPLICACAO: Record<string, string> = {
   PAGE_HAS_NO_LISTINGS:
-    "Esta página não traz os anúncios no HTML: eles são carregados por JavaScript depois que o navegador abre o site. O crawler não consegue lê-la.",
+    "Esta página não traz os anúncios no HTML: eles são carregados por JavaScript depois que o navegador abre o site. O Imovelink não consegue lê-la.",
   MAP_MATCHED_NOTHING:
     "Não consegui identificar os anúncios nesta página. Tente o endereço da listagem completa, com os imóveis já visíveis.",
   BLOCKED_BY_ROBOTS: "O robots.txt deste site proíbe a leitura desta página.",

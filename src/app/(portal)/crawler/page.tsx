@@ -172,7 +172,7 @@ export default function CrawlerPage() {
     return (
       <div className="dashboard">
         <div className="page-heading">
-          <h1>Crawler</h1>
+          <h1>Anúncios do mercado</h1>
         </div>
         <p className="ai-search-note">
           Apenas gestores e administradores podem cadastrar fontes externas.
@@ -191,10 +191,10 @@ export default function CrawlerPage() {
     <div className="dashboard">
       <div className="page-heading">
         <div>
-          <h1>Crawler</h1>
+          <h1>Anúncios do mercado</h1>
           <p className="ai-search-note">
-            Indexe anúncios de outros sites. O Imovelink guarda apenas os dados
-            e o link: fotos e descrição permanecem na origem.
+            Acompanhe os anúncios de outras imobiliárias. O Imovelink guarda
+            apenas os dados e o link: fotos e descrição permanecem na origem.
           </p>
         </div>
       </div>

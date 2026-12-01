@@ -29,7 +29,7 @@ const NAV_ITEMS = [
   { href: "/minha-vitrine", label: "Vitrine", icon: ShopWindow },
   {
     href: "/crawler",
-    label: "Crawler",
+    label: "Anúncios do mercado",
     icon: Internet,
     permission: "crawler:manage" as const,
   },
