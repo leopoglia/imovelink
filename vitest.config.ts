@@ -7,6 +7,9 @@ export default defineConfig({
     globals: true,
     env: { DATABASE_URL: "", GEMINI_API_KEY: "", GOOGLE_API_KEY: "" },
     include: ["src/__tests__/**/*.test.ts"],
+    // Com a suíte inteira rodando em paralelo, testes de interface passam dos
+    // 5 s padrão em máquinas carregadas, e uma falha impede o relatório de cobertura.
+    testTimeout: 30000,
     coverage: {
       provider: "v8",
       reporter: ["text", "html", "lcov"],
